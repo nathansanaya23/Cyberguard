@@ -1,0 +1,141 @@
+/* CyberGuard AI Content Script Styles */
+
+.cyberguard-blurred {
+  filter: blur(8px) !important;
+  user-select: none !important;
+  pointer-events: none !important;
+  transition: filter 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.cyberguard-hidden {
+  display: none !important;
+}
+
+.cyberguard-wrapper {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+}
+
+.cyberguard-shield-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, rgba(30, 18, 43, 0.95) 0%, rgba(45, 26, 66, 0.95) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  color: #FDFBF7;
+  padding: 8px 14px;
+  border-radius: 9999px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4), 0 0 10px rgba(139, 92, 246, 0.2);
+  transition: all 0.2s ease;
+  z-index: 1000;
+  margin: 6px 0;
+  backdrop-filter: blur(8px);
+}
+
+.cyberguard-shield-badge:hover {
+  background: linear-gradient(135deg, rgba(45, 26, 66, 0.95) 0%, rgba(139, 92, 246, 0.3) 100%);
+  border-color: rgba(139, 92, 246, 0.8);
+  box-shadow: 0 6px 18px rgba(139, 92, 246, 0.35);
+  transform: translateY(-1px);
+}
+
+.cyberguard-badge-risk {
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.cyberguard-risk-critical,
+.cyberguard-risk-severe {
+  background: rgba(239, 68, 68, 0.25);
+  color: #FCA5A5;
+  border: 1px solid rgba(239, 68, 68, 0.5);
+}
+
+.cyberguard-risk-high {
+  background: rgba(244, 63, 94, 0.25);
+  color: #FDA4AF;
+  border: 1px solid rgba(244, 63, 94, 0.5);
+}
+
+.cyberguard-risk-medium {
+  background: rgba(245, 158, 11, 0.25);
+  color: #FCD34D;
+  border: 1px solid rgba(245, 158, 11, 0.5);
+}
+
+.cyberguard-risk-low {
+  background: rgba(16, 185, 129, 0.25);
+  color: #6EE7B7;
+  border: 1px solid rgba(16, 185, 129, 0.5);
+}
+
+.cyberguard-warning-banner {
+  background: linear-gradient(135deg, rgba(30, 18, 43, 0.96) 0%, rgba(45, 26, 66, 0.96) 100%);
+  border: 1px solid rgba(244, 63, 94, 0.4);
+  border-left: 4px solid #F43F5E;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.cyberguard-warning-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cyberguard-warning-title {
+  color: #FDFBF7;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cyberguard-warning-desc {
+  color: #A78BFA;
+  font-size: 11px;
+}
+
+.cyberguard-warning-action {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  color: #FDFBF7;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cyberguard-warning-action:hover {
+  background: rgba(139, 92, 246, 0.3);
+  border-color: #8B5CF6;
+}
+
+.cyberguard-overlay-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18, 9, 26, 0.5);
+  backdrop-filter: blur(2px);
+  z-index: 10;
+  border-radius: 8px;
+}

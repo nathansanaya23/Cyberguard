@@ -1,0 +1,66 @@
+:root {
+  --bg-primary: #12091A;
+  --bg-secondary: #1E122B;
+  --bg-tertiary: #2D1A42;
+  --accent-violet: #8B5CF6;
+  --accent-pink: #F43F5E;
+  --text-primary: #FDFBF7;
+  --text-secondary: #A78BFA;
+  --text-muted: #9CA3AF;
+  --border-standard: rgba(139, 92, 246, 0.2);
+  --radius-md: 14px;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.options-container {
+  max-width: 680px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-standard);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.checkbox-label {
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.checkbox-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,12 @@
+{
+  "name": "cyberguard-ai",
+  "version": "1.0.0",
+  "description": "CyberGuard AI — Safer Forums. Kinder Humans.",
+  "scripts": {
+    "dev": "npm run dev --prefix webapp",
+    "build": "npm run build --prefix webapp",
+    "preview": "npm run preview --prefix webapp",
+    "install:all": "npm install --prefix webapp"
+  },
+  "private": true
+}
